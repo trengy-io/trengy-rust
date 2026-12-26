@@ -18,7 +18,7 @@ use crate::types::{
 };
 
 /// Version of this library.
-pub const VERSION: &str = "0.1.0";
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 /// The address of the API.
 pub const DEFAULT_BASE_URL: &str = "https://trengy.io/api/v1";
 /// Final statuses of an order bought from the balance.
